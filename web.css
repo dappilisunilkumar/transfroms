@@ -1,0 +1,135 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    /* background-color: black; */
+}
+.navbar{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: white;
+    position: sticky;
+    top: 0%;
+    z-index: 1;
+    height: 100px;
+}
+.searchbar{
+    display: flex;
+    border: 1px solid;
+    height: 50px;
+    width: 950px;
+    align-items: center;
+    border-radius: 20px;
+    padding: 10px;
+    background-color: whitesmoke;
+}
+.logo{
+    display: flex;
+}
+.bar{
+  
+    width: 800px;
+    height: 40px;
+    padding: 10px;
+    border: none;
+    outline: none;
+    background-color: whitesmoke;
+   
+    
+}
+.line{
+    height: 35px;
+    width: 1px ;
+    border: 1px solid;
+    margin: 2px;
+
+}
+.png1{
+    display: flex;
+    gap: 15px;
+    padding: 5px;
+    align-items: center;
+
+}
+.logo{
+  
+    width: 200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.head1{
+    font-size: 25px;
+    color: whitesmoke;
+    border: 1px solid;
+    height: 40px;
+    width: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+    border-radius:50% ;
+    background-color: rgb(151, 151, 151);
+
+}
+.subnav{
+
+    height: 30px;
+    width: 1100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+}
+a{
+    color: black;
+    text-decoration: none;
+}
+a:hover{
+    color: blue;
+}
+.imagecontainer{
+   
+    height: 250px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.borderimg{
+    /* border-radius: 20px; */
+}
+.borderimg:hover{
+    /* transform: translate(2px);
+    transition-duration: 0.3s; */
+    transform: scale(1.1);
+}
+.subimg{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid ;
+    justify-content: center;
+    align-items: center  ;
+    height: 170px;
+    border-radius:20px ;
+    overflow: hidden;
+}
+.imgbox{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.p1{
+    padding: 10px;
+}
+.head2{
+
+ height: 70px;
+ width: 600px;
+ display: flex;
+ justify-content: center;
+ align-items: center;
+ 
+}
